@@ -1,2 +1,2 @@
-PASS 1 {"good": 1982, "bad": 1978, "samples": 150, "counts": [[8, 64, 32, 32], [16, 256, 128, 128], [25, 625, 313, 312], [30, 900, 450, 450], [40, 1600, 800, 800], [50, 2500, 1250, 1250]]}
-PASS 2: desktop/mobile, preview, correct/repeat/wrong, hint, victory, timeout, review, retry, DIY persistence, insufficient words, 2500 cards, hard penalty, zoom, 625 odd balance, no page errors
+PASS 1: 150 shuffled decks, 6 sizes, 2 copies per word, category balance, DIY
+PASS 2: browser desktop/mobile, single selection, same-card block, mismatch reset, match score, hint, all-pair win, biblical-pair win, timeout, retry, 2500 cards, hard penalty, DIY mock save/restore, odd grid, no page errors
