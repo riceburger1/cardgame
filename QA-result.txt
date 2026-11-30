@@ -1,2 +1,3 @@
-PASS 1: 150 shuffled decks, 6 sizes, 2 copies per word, category balance, DIY
+PASS 1: 225 shuffled decks, 9 sizes, 2 copies per word, category balance, DIY
+PASS: 4x4, 6x6, 10x10 UI selection, preview, board counts, scoring and full wins
 PASS 2: browser desktop/mobile, single selection, same-card block, mismatch reset, match score, hint, all-pair win, biblical-pair win, timeout, retry, 2500 cards, hard penalty, DIY mock save/restore, odd grid, no page errors
